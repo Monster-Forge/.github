@@ -25,14 +25,23 @@ From a gaming identity that began in 2014 to a development community established
 
 ## What we're building
 
+### Games & modding
+
 | Project | Ecosystem | Vision |
 | :--- | :--- | :--- |
+| **NightCityEmpire** | Cyberpunk 2077 | An immersive business simulation: manage a player-owned nightclub through the in-game NET browser and experience the effects of your decisions in Night City. |
 | **RimWeave** | RimWorld | An extensible framework for authoring new gameplay mechanics and emergent experiences. |
 | **RimMegastructures** | RimWorld | Ambitious large-scale structures and gameplay systems. |
-| **NightCityEmpire** | Cyberpunk 2077 | New narrative experiences and interactive systems set in Night City. |
 | **WeaponClicker** | Standalone games | An incremental game focused on progression and weapon systems. |
 
-These projects are in development. Public repositories, documentation and download links will be added when they are ready to share.
+### AI & developer technology
+
+| Project | Domain | Vision |
+| :--- | :--- | :--- |
+| **PlotVaults** | Narrative AI · KyvorAI | A narrative platform where authors create Plots, organize them in Vaults and run them as Timelines. |
+| **Automation Manager** | Agentic software engineering | A Windows-based orchestration platform coordinating multiple development projects, AI implementation and review agents, isolated workspaces, verification and human oversight. Used in our own development workflows. |
+
+Our development portfolio spans games, modding frameworks, narrative AI and the engineering tools that support them. Projects are at different stages of development; public repositories, documentation and download links will be added when ready to share. PlotVaults is a KyvorAI project, featured here as part of the founder's wider development portfolio.
 
 ## What drives us
 
