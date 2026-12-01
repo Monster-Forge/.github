@@ -30,7 +30,9 @@ From a gaming identity that began in 2014 to a development community established
 | Project | Ecosystem | Vision |
 | :--- | :--- | :--- |
 | **NightCityEmpire** | Cyberpunk 2077 | An immersive business simulation: manage a player-owned nightclub through the in-game NET browser and experience the effects of your decisions in Night City. |
-| **RimWeave** | RimWorld | An extensible framework for authoring new gameplay mechanics and emergent experiences. |
+| **Night City After Dark** | Cyberpunk 2077 | An interactive messaging anthology with original characters, branching conversations and independently authored story packs. |
+| **[Cyberpunk radio mod](https://www.nexusmods.com/cyberpunk2077/mods/39994)** | Cyberpunk 2077 | Published radio project — available on Nexus Mods. |
+| **RimWeave** | RimWorld | An extensible framework for authoring new gameplay mechanics and emergent experiences, with separately authored content packs. |
 | **RimMegastructures** | RimWorld | Ambitious large-scale structures and gameplay systems. |
 | **WeaponClicker** | Standalone games | An incremental game focused on progression and weapon systems. |
 
@@ -41,7 +43,11 @@ From a gaming identity that began in 2014 to a development community established
 | **PlotVaults** | Narrative AI · KyvorAI | A narrative platform where authors create Plots, organize them in Vaults and run them as Timelines. |
 | **Automation Manager** | Agentic software engineering | A Windows-based orchestration platform coordinating multiple development projects, AI implementation and review agents, isolated workspaces, verification and human oversight. Used in our own development workflows. |
 
-Our development portfolio spans games, modding frameworks, narrative AI and the engineering tools that support them. Projects are at different stages of development; public repositories, documentation and download links will be added when ready to share. PlotVaults is a KyvorAI project, featured here as part of the founder's wider development portfolio.
+Our development portfolio spans games, modding frameworks, narrative AI and the engineering tools that support them. The Cyberpunk radio mod is already published; the other listed projects are in development. Public repositories, documentation and additional download links will be added when ready to share. PlotVaults is a KyvorAI project, featured here as part of the founder's wider development portfolio.
+
+### Content creation
+
+Our frameworks are designed to separate the underlying technology from the experiences built on top of it. RimWeave content packs and Night City After Dark story packs will have their own authoring and discovery spaces in the Monster Forge community. Official and community-created releases will be clearly credited and linked when available.
 
 ## What drives us
 
