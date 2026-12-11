@@ -68,16 +68,26 @@ We want to bring together people who enjoy creating as much as playing.
 | Playtester | Testing features, reporting bugs and sharing feedback |
 | Player | Suggesting ideas and supporting the projects you enjoy |
 
-Follow the organization and the [DaniTheMonster Nexus Mods profile](https://www.nexusmods.com/profile/DaniTheMonster) for future releases and community announcements. Contribution guidelines and community channels will be announced as they open.
+Join our [Discord community](https://discord.com/invite/sRVdZN83Sb) to discuss projects, share feedback and participate in community workshops. Follow the organization and the [DaniTheMonster Nexus Mods profile](https://www.nexusmods.com/profile/DaniTheMonster) for future releases.
 
-## Find us
+## Join the Forge
 
-| Platform | Official presence |
-| :--- | :--- |
-| GitHub | [Monster Forge](https://github.com/Monster-Forge) |
-| Nexus Mods | [DaniTheMonster](https://www.nexusmods.com/profile/DaniTheMonster) |
-| Founder | [@danieelbog](https://github.com/danieelbog) |
-| Discord, website & supporter pages | Coming soon |
+Connect with the Monster Forge community, follow development, watch showcases or voluntarily support our independent work.
+
+<div align="center">
+
+<a href="https://discord.com/invite/sRVdZN83Sb"><img src="https://raw.githubusercontent.com/Monster-Forge/.github/main/assets/social/discord.png" width="150" height="150" alt="Discord" /></a>
+<a href="https://github.com/Monster-Forge"><img src="https://raw.githubusercontent.com/Monster-Forge/.github/main/assets/social/github.png" width="150" height="150" alt="GitHub" /></a>
+<a href="https://www.youtube.com/@DaniTheMonster"><img src="https://raw.githubusercontent.com/Monster-Forge/.github/main/assets/social/youtube.png" width="150" height="150" alt="YouTube" /></a>
+<a href="https://www.patreon.com/cw/MonsterForgee"><img src="https://raw.githubusercontent.com/Monster-Forge/.github/main/assets/social/patreon.png" width="150" height="150" alt="Patreon" /></a>
+
+</div>
+
+[Discord](https://discord.com/invite/sRVdZN83Sb) · [GitHub](https://github.com/Monster-Forge) · [YouTube](https://www.youtube.com/@DaniTheMonster) · [Patreon](https://www.patreon.com/cw/MonsterForgee)
+
+Financial support is optional.
+
+Find our published mods on [Nexus Mods](https://www.nexusmods.com/profile/DaniTheMonster) and follow our founder [@danieelbog](https://github.com/danieelbog).
 
 ---
 
